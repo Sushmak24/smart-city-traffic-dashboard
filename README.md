@@ -1,9 +1,36 @@
 Smart City Traffic Analysis Dashboard
-This project provides an interactive dashboard for analyzing traffic patterns in smart cities. Using historical traffic data, the dashboard visualizes key insights such as average traffic by junction, hourly patterns, daily and monthly trends, and traffic heatmaps.
+A modern Streamlit dashboard to analyze traffic patterns across city junctions.
 
-The dashboard supports city governments in understanding traffic dynamics through:
-- Real-time filtering by junctions
-- Visual analytics with charts and heatmaps
-- Data-driven insights for traffic management and urban planning
+Features
 
-Built with Streamlit, Pandas, Matplotlib, and Seaborn for efficient data processing and visualization.
+Interactive charts with Plotly (hourly, daily, monthly trends)
+
+Junction filter and cached data loading
+
+Dark-themed UI with KPI cards
+
+Tech Stack
+
+Streamlit, Pandas, Plotly
+
+Setup
+
+python -m venv .venv
+
+source .venv/bin/activate (Windows: ..venv\Scripts\Activate)
+
+pip install -r requirements.txt
+
+streamlit run app.py
+
+Data
+
+Place CSV at datasets/train_aWnotuB.csv
+
+Screenshots
+
+Add images in /assets if available
+
+License
+
+MIT (optional)
